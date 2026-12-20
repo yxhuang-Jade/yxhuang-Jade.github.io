@@ -10,7 +10,7 @@ redirect_from:
 
 
 
-Hi!I am a prospective Master’s student admitted to the School of Computer Science and Engineering at the University of Electronic Science and Technology of China (UESTC), with enrollment scheduled for September 2025 under the 2025 academic cohort.M, supervised by Prof. [Shuo Shang](https://scholar.google.com/citations?user=8qdXaOkAAAAJ) (Co-supervised with [Shen Gao](https://shengaopku.github.io/)) from 2025. My research interests include Generative Recommendation, LLM-based Recommendation and Agentic Recommendation. You can reach me via email at [yuxi.h.cs@gmail.com](mailto:yuxi.h.cs@gmail.com).
+Hi! I am a master’s student at the School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC). I enrolled in 2025 and am supervised by Prof. [Shuo Shang](https://scholar.google.com/citations?user=8qdXaOkAAAAJ) (Co-supervised with [Shen Gao](https://shengaopku.github.io/)). My research interests include Generative Recommendation, LLM-based Recommendation and Agentic Recommendation. You can reach me via email at [yuxi.h.cs@gmail.com](mailto:yuxi.h.cs@gmail.com).
 
 
 
